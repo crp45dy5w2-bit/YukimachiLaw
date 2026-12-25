@@ -50,3 +50,7 @@ Xcode で `YukimachiLaw.xcodeproj` を開いて ⌘R。
 ## ライセンス
 
 [MIT License](LICENSE)
+
+---
+
+<p align="center"><sub>POWERED BY CLAUDE CODE</sub></p>
